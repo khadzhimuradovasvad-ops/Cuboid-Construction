@@ -1,12 +1,12 @@
 # SYMPHONY | Q
 
-## Exact Cuboid Construction, Inverse Metric Reconstruction, and the Pathology of Static Lattices
+## Exact Cuboid Construction, Inverse Metric Reconstruction, and the Limitation of Static Lattices
 
-**Author:** Asvad Khadzhimuradov (1_1_0)  
+**Author:** Asvad Khadzhimuradov
 **Research project:** SYMPHONY  
-**Protocol:** Q–RD–03 | Public Research Publication 001  
+**Protocol:** Q-RD-03 | Public Research Publication 001 (Revised) | v0.0.2 
 **Date:** December 17, 2026  
-**Mathematical analysis and documentation:** AI-assisted mathematical analysis and drafting.
+
 
 ## 1. The result: an exact cuboid
 
@@ -943,7 +943,7 @@ This public mathematical report consolidates the recorded work in the following 
 
 The sources above are identified for provenance. The proprietary Q equations, computational architecture, implementation, private reports and raw experimental records are not part of the public repository. The mathematical definitions, proofs, exact datasets and independent verification required to reproduce the public results are included here.
 
-**Asvad Khadzhimuradov (1_1_0)**  
+**Asvad Khadzhimuradov**  
 SYMPHONY Research Project | Q–000  
 December 17, 2026
 
