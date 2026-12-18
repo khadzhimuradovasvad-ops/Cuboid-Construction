@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "parameter_cases": 999,
+  "parameter_interval": [
+    2,
+    1000
+  ],
+  "general_states": 64,
+  "addresses": 15,
+  "pairs": 105,
+  "planes": 23,
+  "plane_pairs": 253,
+  "angle_combinations": 1365,
+  "angle_classes_cube": 17,
+  "scope": "Exact public cuboid geometry, moment inversion and dimensional collapse."
+}
