@@ -4,8 +4,11 @@ title: "Cuboid Construction in Exact Arithmetic, Inverse Metric Reconstruction, 
 authors:
   - family-names: Khadzhimuradov
     given-names: Asvad
+    orcid: "https://orcid.org/0009-0002-2585-4849"
 version: "0.0.3"
-type: dataset
+type: software
+doi: "10.5281/zenodo.25383798"
+repository-code: "https://github.com/khadzhimuradovasvad-ops/Cuboid-Construction"
 keywords:
   - cuboid geometry
   - exact arithmetic
