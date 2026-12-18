@@ -6,7 +6,7 @@
 **Research project:** SYMPHONY  
 **Protocol:** Q-RD-03 | Public Research Publication 001 (Revised) | v0.0.2 
 **Date:** December 17, 2026  
-
+**DOI:** [10.5281/zenodo.25368307](https://doi.org/10.5281/zenodo.25368307)
 
 ## 1. The result: an exact cuboid
 
