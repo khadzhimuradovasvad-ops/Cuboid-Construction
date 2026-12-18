@@ -1,10 +1,8 @@
-# SYMPHONY | Q
-
-## Exact Cuboid Construction, Inverse Metric Reconstruction, and the Limitation of Static Lattices
+# Exact Cuboid Construction, Inverse Metric Reconstruction, and the Limitation of Static Lattices
 
 **Author:** Asvad Khadzhimuradov
 **Research project:** SYMPHONY  
-**Protocol:** Q-RD-03 | Public Research Publication 001 (Revised) | v0.0.3 
+**Version:** v0.0.3  
 **Date:** December 17, 2026  
 **ORCID:** [0009-0002-2585-4849](https://orcid.org/0009-0002-2585-4849)  
 **Mathematical analysis and documentation:** AI-assisted mathematical analysis and drafting.  
@@ -935,28 +933,10 @@ The unified parameter rule constructs the full cuboid from one integer parameter
 
 **A restriction of metric representation is not a restriction on the existence of the Euclidean object.** The exact constructions and proofs in this publication express that distinction in explicit arithmetic, rather than treating noninteger distances as calculation errors.
 
-## Research provenance and disclosure
+## 12. Scope of the mathematical results
 
-This public mathematical report consolidates the recorded work in the following SYMPHONY protocols and the subsequent single-parameter construction developed on December 17, 2026:
-
-- Q–OBS–01, *Q Cuboid: Observation Protocol*, December 16, 2026, sections 1–3 (recorded count sequence).
-- Q–MATH–01, *Q Cuboid: Scaling Law*, December 16, 2026, sections 1–4 (exact scale correspondences).
-- Q–MATH–02, *Q Cuboid Structure: Correspondence 24*, December 16, 2026, sections 2–6 (address structure and reciprocal transformation).
-- Q–RD–02, *Q: Complete Map of the Cuboid Structure*, December 17, 2026, pages 2–14 (counts, joint coefficients, moment derivation and symmetric solution).
-- Q–RD–03, public parameter-family and collapse calculations, December 17, 2026 (consolidated in this publication).
-
-The sources above are identified for provenance. The proprietary Q equations, computational architecture, implementation, private reports and raw experimental records are not part of the public repository. The mathematical definitions, proofs, exact datasets and independent verification required to reproduce the public results are included here.
-
-**Asvad Khadzhimuradov**  
-SYMPHONY Research Project | Q–000  
-December 17, 2026
-
-## 12. Scope and public note
-
-Theorem 5 closes the consecutive-edge family `(m-1, m, m+1)` for every integer `m ≥ 2` with respect to the seven-integer-length condition. It neither asserts nor implies that a perfect cuboid cannot exist outside this family. The general perfect-cuboid existence question over arbitrary positive integer triples `(a,b,c)` remains open (see [Perfect Cuboid, Wolfram MathWorld](https://mathworld.wolfram.com/PerfectCuboid.html), accessed December 18, 2026).
+Theorem 5 closes the consecutive-edge family `(m-1, m, m+1)` for every integer `m ≥ 2` with respect to the seven-integer-length condition. It neither asserts nor implies that a perfect cuboid cannot exist outside this family. The theorem is restricted to the stated family.
 
 Theorem 3 concerns a fixed positive minimum separation between geometric nodes and the impossibility of representing an entire exact refinement or continuous collapse trajectory as distances between those nodes. It is not a general nonexistence theorem for integer cuboids, and it does not rule out symbolic arithmetic or searches over arbitrary integer triples.
 
-**Public note.** Another few quintillion candidates, or even millions of years of searching, would not alter the algebraic conclusion for the family in Theorem 5 or the fixed-spacing obstruction in Theorem 3. This is a rhetorical observation about the independence of the proofs from the size of an enumeration, not a measured search total, a runtime estimate, or a claim that searches outside the stated family are futile.
 
-**Edition note.** Release v0.0.3 includes the English and German PDF editions linked above. This README preserves the detailed mathematical exposition from v0.0.2.
