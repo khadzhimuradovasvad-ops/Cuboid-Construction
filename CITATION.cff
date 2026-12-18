@@ -1,12 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite this mathematical research publication as follows."
-title: "SYMPHONY | Q — Exact Cuboid Construction, Inverse Metric Reconstruction, and the Limitation of Static Lattices"
+title: "Cuboid Construction in Exact Arithmetic, Inverse Metric Reconstruction, and the Limitation of Static Lattices"
 authors:
   - family-names: Khadzhimuradov
     given-names: Asvad
-version: "0.0.2"
-doi: "10.5281/zenodo.25368307"
-date-released: 2026-12-18
+version: "0.0.3"
 type: dataset
 keywords:
   - cuboid geometry

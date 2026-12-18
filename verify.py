@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Public geometry only. Exact integer/rational arithmetic; no Q dependencies."""
+"""Cuboid geometry verification using exact integer and rational arithmetic."""
 from itertools import product, combinations
 from fractions import Fraction as F
 from collections import Counter
